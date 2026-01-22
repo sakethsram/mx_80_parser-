@@ -1,0 +1,6 @@
+Detect   Transmit
+Address                  State     Interface      Time     Interval  Multiplier
+194.180.106.154          Up        xe-0/0/3.0     0.300     0.100        3   
+194.180.106.156          Up        xe-0/0/2.0     0.300     0.100        3   
+
+2 sessions, 2 clients

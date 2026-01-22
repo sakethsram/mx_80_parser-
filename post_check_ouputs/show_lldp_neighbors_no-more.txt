@@ -1,0 +1,4 @@
+Local Interface    Parent Interface    Chassis Id          Port info          System Name
+xe-0/0/2           -                   3c:8a:b0:8a:42:28   xe-0/0/2           ASXPER01.mynetwork.bolt.net
+ge-1/1/6           -                   64:87:88:a7:0c:40   ge-0/0/17          CXAMGN01            
+xe-0/0/1           -                   84:eb:ef:88:d7:17   Ethernet1/16       CXALLN04.mynetwork.bolt.net

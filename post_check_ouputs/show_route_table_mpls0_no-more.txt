@@ -1,0 +1,302 @@
+mpls.0: 120 destinations, 120 routes (120 active, 0 holddown, 0 hidden)
++ = Active Route, - = Last Active, * = Both
+
+0                  *[MPLS/0] 69w1d 21:26:41, metric 1
+                       to table inet.0
+0(S=0)             *[MPLS/0] 69w1d 21:26:41, metric 1
+                       to table mpls.0
+1                  *[MPLS/0] 69w1d 21:26:41, metric 1
+                       Receive
+2                  *[MPLS/0] 69w1d 21:26:41, metric 1
+                       to table inet6.0
+2(S=0)             *[MPLS/0] 69w1d 21:26:41, metric 1
+                       to table mpls.0
+13                 *[MPLS/0] 69w1d 21:26:41, metric 1
+                       Receive
+16                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.0 (CUST-AUTUMN_COMPASS-ADMIN-CXA02), Pop      
+17                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.1 (CUST-QUADEYE-ADMIN-CXA02), Pop      
+18                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.2 (CUST-SCHONFELD-ADMIN-CXA02), Pop      
+19                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.3 (MP-ACCEDIAN-CXA02), Pop      
+20                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.4 (MP-ADMIN-CXA02), Pop      
+21                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.5 (MP-DCN-CXA02), Pop      
+22                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.6 (MP-IDRAC-CXA02), Pop      
+23                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.7 (MP-INFRA-DC), Pop      
+24                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.8 (MP-OSS-CXA02), Pop      
+25                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.9 (MP-PROD-BACKBONE-CXA02), Pop      
+26                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.10 (MP-UAT-BACKBONE-CXA02), Pop      
+27                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.11 (PROV-ASX-CXA02), Pop      
+28                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.12 (PROV-ASXCOMNEWS_MRSTAR-CXA02), Pop      
+29                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.13 (PROV-CBOE-CXA02), Pop      
+30                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.14 (PROV-CHI_X-CXA02), Pop      
+31                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.15 (PROV-FEX-CXA02), Pop      
+32                 *[VPN/0] 69w1d 21:26:35
+                    >  via lsi.16 (PROV-IFS-CXA02), Pop      
+33                 *[VPN/0] 69w1d 21:25:20
+                    >  via vt-0/0/0.3651, Pop      
+34                 *[VPN/0] 69w1d 21:25:20
+                    >  via vt-0/0/0.3650, Pop      
+2001               *[L-ISIS/6] 1w3d 23:36:14, metric 0
+                    >  to 194.180.106.156 via xe-0/0/2.0, Pop      
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 363044, Push 163028(top)
+2001(S=0)          *[L-ISIS/6] 1w3d 23:36:14, metric 0
+                    >  to 194.180.106.156 via xe-0/0/2.0, Pop      
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 363044, Push 163028(top)
+2002               *[L-ISIS/6] 29w4d 16:46:51, metric 0
+                    >  to 194.180.106.156 via xe-0/0/2.0, Pop      
+2002(S=0)          *[L-ISIS/6] 29w4d 16:46:51, metric 0
+                    >  to 194.180.106.156 via xe-0/0/2.0, Pop      
+2084               *[L-ISIS/6] 3w0d 03:18:26, metric 0
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363035, Push 163028(top)
+2084(S=0)          *[L-ISIS/6] 3w0d 03:18:26, metric 0
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363035, Push 163028(top)
+2085               *[L-ISIS/6] 1w3d 23:36:14, metric 0
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+2085(S=0)          *[L-ISIS/6] 1w3d 23:36:14, metric 0
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+2140               *[VPN/170] 43w3d 18:44:02
+                    >  via ms-0/2/0.2, Pop      
+5820               *[RSVP/7/1] 1w3d 23:35:53, metric 1
+                    >  to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->194.180.106.152
+5821               *[RSVP/7/1] 1w3d 23:35:52, metric 1
+                    >  to 194.180.106.156 via xe-0/0/2.0, label-switched-path Bypass->194.180.106.153
+5821(S=0)          *[RSVP/7/1] 1w3d 23:35:52, metric 1
+                    >  to 194.180.106.156 via xe-0/0/2.0, label-switched-path Bypass->194.180.106.153
+5830               *[RSVP/7/2] 1w3d 23:30:12, metric 1
+                    >  via vt-0/0/0.3651, Pop      
+5831               *[RSVP/7/2] 1w3d 23:30:06, metric 1
+                    >  via vt-0/0/0.3650, Pop      
+5858               *[RSVP/7/1] 1w0d 00:13:16, metric 1
+                    >  to 194.180.106.156 via xe-0/0/2.0, label-switched-path Bypass->10.210.1.205
+5859               *[RSVP/7/1] 1w0d 00:13:12, metric 1
+                    >  to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->10.210.1.206
+5859(S=0)          *[RSVP/7/1] 1w0d 00:13:12, metric 1
+                    >  to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->10.210.1.206
+5898               *[RSVP/7/2] 3d 20:33:38, metric 1
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 8274
+                       to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->194.180.106.156
+                       via vt-0/0/0.3650, Pop      
+5899               *[RSVP/7/2] 3d 20:33:37, metric 1
+                    >  via vt-0/0/0.3651, Pop      
+5900               *[RSVP/7/2] 3d 20:33:35, metric 1
+                    >  via vt-0/0/0.3650, Pop      
+5901               *[RSVP/7/2] 3d 20:33:34, metric 1
+                    >  via vt-0/0/0.3650, Pop      
+5902               *[RSVP/7/2] 3d 20:33:34, metric 1
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 8276
+                       to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->194.180.106.156
+                       via vt-0/0/0.3651, Pop      
+5903               *[RSVP/7/2] 3d 20:33:32, metric 1
+                    >  via vt-0/0/0.3651, Pop      
+5905               *[RSVP/7/2] 3d 20:31:24, metric 1
+                    >  via vt-0/0/0.3651, Pop      
+5907               *[RSVP/7/2] 3d 20:31:22, metric 1
+                    >  via vt-0/0/0.3650, Pop      
+5916               *[RSVP/7/2] 1d 00:31:47, metric 1
+                    >  via vt-0/0/0.3651, Pop      
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 8294
+                       to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->194.180.106.156
+5917               *[RSVP/7/2] 1d 00:31:47, metric 1
+                    >  via vt-0/0/0.3651, Pop      
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 8295
+                       to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->194.180.106.156
+5918               *[RSVP/7/2] 1d 00:31:47, metric 1
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 8296
+                       to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->194.180.106.156
+                       via vt-0/0/0.3650, Pop      
+5919               *[RSVP/7/2] 1d 00:31:46, metric 1
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 8297
+                       to 194.180.106.154 via xe-0/0/3.0, label-switched-path Bypass->194.180.106.156
+                       via vt-0/0/0.3650, Pop      
+163001             *[L-ISIS/6] 06:24:00, metric 128500
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163001
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363001, Push 163028(top)
+163002             *[L-ISIS/6] 06:24:00, metric 128250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163002
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363002, Push 163028(top)
+163003             *[L-ISIS/6] 06:24:00, metric 128950
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163003
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363003, Push 163028(top)
+163004             *[L-ISIS/6] 06:24:00, metric 128800
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163004
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363004, Push 163028(top)
+163009             *[L-ISIS/6] 06:24:00, metric 132900
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163009
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363009, Push 163028(top)
+163010             *[L-ISIS/6] 06:24:00, metric 133150
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163010
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363010, Push 163028(top)
+163011             *[L-ISIS/6] 06:24:00, metric 139950
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163011
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363011, Push 163028(top)
+163012             *[L-ISIS/6] 06:24:00, metric 140200
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163012
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363012, Push 163028(top)
+163013             *[L-ISIS/6] 06:24:00, metric 140950
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163013
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363013, Push 163028(top)
+163014             *[L-ISIS/6] 06:24:00, metric 141200
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163014
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363014, Push 163028(top)
+163017             *[L-ISIS/6] 06:24:00, metric 141650
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163017
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363017, Push 163028(top)
+163018             *[L-ISIS/6] 06:24:00, metric 134950
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163018
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363018, Push 163028(top)
+163019             *[L-ISIS/6] 06:24:00, metric 135200
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163019
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363019, Push 163028(top)
+163020             *[L-ISIS/6] 3d 21:20:26, metric 119250
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163020
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163020
+163021             *[L-ISIS/6] 3d 21:20:26, metric 119000
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163021
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163021
+163022             *[L-ISIS/6] 3d 21:20:26, metric 126880
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163022
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163022
+163023             *[L-ISIS/6] 3d 21:20:26, metric 127130
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163023
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163023
+163024             *[L-ISIS/6] 3d 21:20:26, metric 126250
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163024
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163024
+163025             *[L-ISIS/6] 3d 21:20:26, metric 126500
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163025
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163025
+163026             *[L-ISIS/6] 3d 21:20:26, metric 119810
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163026
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163026
+163027             *[L-ISIS/6] 3d 21:20:26, metric 119645
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163027
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163027
+163028             *[L-ISIS/6] 1w3d 23:36:14, metric 57750
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163028
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163028
+163029             *[L-ISIS/6] 1w3d 23:36:14, metric 58000
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163029
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163029
+163030             *[L-ISIS/6] 1w3d 23:36:14, metric 58050
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163030
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163030
+163031             *[L-ISIS/6] 1w3d 23:36:14, metric 58300
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163031
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163031
+163032             *[L-ISIS/6] 1w3d 23:36:14, metric 58350
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163032
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163032
+163033             *[L-ISIS/6] 1w3d 23:36:14, metric 58600
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163033
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163033
+163034             *[L-ISIS/6] 1w3d 23:36:14, metric 45750
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163034
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363034, Push 163028(top)
+163035             *[L-ISIS/6] 1w3d 23:36:14, metric 45500
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363035, Push 163028(top)
+163035(S=0)        *[L-ISIS/6] 1w3d 23:36:14, metric 45500
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363035, Push 163028(top)
+163036             *[L-ISIS/6] 3d 20:34:38, metric 63750
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163036
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 163036, Push 163030(top)
+163037             *[L-ISIS/6] 3d 20:34:38, metric 64000
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163037
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 163037, Push 163030(top)
+163038             *[L-ISIS/6] 1w3d 23:36:14, metric 58350
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163038
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163038
+163039             *[L-ISIS/6] 1w3d 23:36:14, metric 58300
+                    >  to 194.180.106.156 via xe-0/0/2.0, Swap 163039
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 163039
+163040             *[L-ISIS/6] 1w3d 23:36:14, metric 46500
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163040
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363040, Push 163028(top)
+163041             *[L-ISIS/6] 1w0d 00:11:04, metric 46250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163041
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363041, Push 163031(top)
+163042             *[L-ISIS/6] 3d 20:34:38, metric 64500
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163042
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 163042, Push 163030(top)
+163043             *[L-ISIS/6] 1d 00:34:53, metric 64250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163043
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 163043, Push 163029(top)
+163044             *[L-ISIS/6] 1w3d 23:36:14, metric 250
+                    >  to 194.180.106.156 via xe-0/0/2.0, Pop      
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 363044, Push 163028(top)
+163044(S=0)        *[L-ISIS/6] 1w3d 23:36:14, metric 250
+                    >  to 194.180.106.156 via xe-0/0/2.0, Pop      
+                       to 194.180.106.154 via xe-0/0/3.0, Swap 363044, Push 163028(top)
+163046             *[L-ISIS/6] 06:24:00, metric 137350
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163046
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363046, Push 163028(top)
+163047             *[L-ISIS/6] 06:24:00, metric 137600
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163047
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363047, Push 163028(top)
+163048             *[L-ISIS/6] 06:24:00, metric 129600
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163048
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363048, Push 163028(top)
+163049             *[L-ISIS/6] 06:24:00, metric 129550
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 163049
+                       to 194.180.106.156 via xe-0/0/2.0, Swap 363049, Push 163028(top)
+165002             *[L-ISIS/14] 2d 05:55:50, metric 128250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165002
+165004             *[L-ISIS/14] 2d 05:55:50, metric 128800
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165004
+165010             *[L-ISIS/14] 1d 23:17:48, metric 135300
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165010
+165012             *[L-ISIS/14] 1d 23:17:48, metric 151640
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165012
+165014             *[L-ISIS/14] 1d 23:17:48, metric 154750
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165014
+165017             *[L-ISIS/14] 1d 23:17:48, metric 154300
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165017
+165019             *[L-ISIS/14] 2d 05:55:50, metric 137800
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165019
+165021             *[L-ISIS/14] 3d 21:20:26, metric 140550
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165021
+165023             *[L-ISIS/14] 3d 04:08:48, metric 148950
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165023
+165025             *[L-ISIS/14] 3d 04:08:48, metric 149620
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165025
+165027             *[L-ISIS/14] 3d 21:20:26, metric 141195
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165027
+165029             *[L-ISIS/14] 1w0d 00:11:04, metric 79550
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165029
+165031             *[L-ISIS/14] 1w0d 00:11:04, metric 79250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165031
+165033             *[L-ISIS/14] 1w0d 00:11:04, metric 79550
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165033
+165035             *[L-ISIS/14] 1w3d 23:36:14, metric 45500
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+165035(S=0)        *[L-ISIS/14] 1w3d 23:36:14, metric 45500
+                    >  to 194.180.106.154 via xe-0/0/3.0, Pop      
+165037             *[L-ISIS/14] 1d 00:34:53, metric 65000
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165037
+165039             *[L-ISIS/14] 1w0d 00:11:04, metric 79850
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165039
+165041             *[L-ISIS/14] 1w0d 00:11:04, metric 46250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165041
+165043             *[L-ISIS/14] 1d 00:34:53, metric 64250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165043
+165047             *[L-ISIS/14] 2d 05:55:50, metric 147250
+                    >  to 194.180.106.154 via xe-0/0/3.0, Swap 165047
+165049             *[L-ISIS/14] 2d 05:55:50, metric 129550

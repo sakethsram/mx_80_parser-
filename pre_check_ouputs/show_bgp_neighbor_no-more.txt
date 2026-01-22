@@ -1,0 +1,934 @@
+Peer: 10.25.12.37 AS 65461     Local: 10.25.12.38 AS 8220 
+  Group: IFS                   Routing-Instance: PROV-IFS-CXA02
+  Forwarding routing-instance: PROV-IFS-CXA02  
+  Type: External    State: Active         Flags: <>
+  Last State: Idle          Last Event: Start
+  Last Error: None
+  Export: [ PROV-IFS-nat-range-out ] Import: [ PROV-IFS-prefixes-in ]
+  Options: <AuthKey RemovePrivateAS LogUpDown PeerAS Refresh>
+  Options: <BfdEnabled>
+  Options: <GracefulShutdownRcv>
+  Authentication key is configured
+  Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 0
+Peer: 10.210.4.122+179 AS 58535 Local: 10.210.4.121+64275 AS 8220 
+  Description: Normalised data peer for MPP UAT FEED
+  Group: MP-UAT-BACKBONE-CXA02 Routing-Instance: MP-UAT-BACKBONE-CXA02
+  Forwarding routing-instance: MP-UAT-BACKBONE-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Cease
+  Export: [ MP-UAT-CXA-OUT ] Import: [ MP-UAT-CXA-IN ]
+  Options: <LocalAddress HoldTime MPNexthop AddressFamily PeerAS Refresh As Override>
+  Options: <GracefulShutdownRcv>
+  Address families configured: inet-unicast
+  Local Address: 10.210.4.121 Holdtime: 20 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 3
+  Last flap event: InterfaceAddrDeleted
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.52     Local ID: 10.210.4.121      Active Holdtime: 20
+  Keepalive Interval: 6          Group index: 4    Peer index: 0    SNMP index: 5     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.3651                    
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table MP-UAT-BACKBONE-CXA02.inet.0 Bit: 80001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              1
+    Received prefixes:            4
+    Accepted prefixes:            4
+    Suppressed due to damping:    0
+    Advertised prefixes:          31
+  Last traffic (seconds): Received 5    Sent 1    Checked 12291953
+  Input messages:  Total 2048622	Updates 4	Refreshes 0	Octets 38923928
+  Output messages: Total 2267438	Updates 111	Refreshes 0	Octets 43085381
+  Output Queue[7]: 0            (MP-UAT-BACKBONE-CXA02.inet.0, inet-unicast)
+Peer: 10.210.4.138+43318 AS 58535 Local: 10.210.4.137+179 AS 8220 
+  Description: Normalised data peer for MPP PROD FEED
+  Group: MP-PROD-BACKBONE-CXA02 Routing-Instance: MP-PROD-BACKBONE-CXA02
+  Forwarding routing-instance: MP-PROD-BACKBONE-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Cease
+  Export: [ MP-PROD-CXA-OUT ] Import: [ MP-PROD-CXA-IN ]
+  Options: <LocalAddress HoldTime MPNexthop AddressFamily PeerAS Refresh As Override>
+  Options: <AcceptRemoteNextHop>
+  Options: <GracefulShutdownRcv>
+  Address families configured: inet-unicast
+  Local Address: 10.210.4.137 Holdtime: 20 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 3
+  Last flap event: InterfaceAddrDeleted
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.52     Local ID: 10.210.4.137      Active Holdtime: 20
+  Keepalive Interval: 6          Group index: 3    Peer index: 0    SNMP index: 4     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.3650                    
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table MP-PROD-BACKBONE-CXA02.inet.0 Bit: 70001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              73
+    Received prefixes:            76
+    Accepted prefixes:            76
+    Suppressed due to damping:    0
+    Advertised prefixes:          29
+  Last traffic (seconds): Received 0    Sent 2    Checked 12291951
+  Input messages:  Total 2048721	Updates 120	Refreshes 0	Octets 38930159
+  Output messages: Total 2267431	Updates 104	Refreshes 0	Octets 43084876
+  Output Queue[6]: 0            (MP-PROD-BACKBONE-CXA02.inet.0, inet-unicast)
+Peer: 10.210.4.206+45112 AS 58535 Local: 10.210.4.205+179 AS 8220 
+  Description: MP ADMIN perfixes from CXA-ASX
+  Group: MP-ADMIN-CXA-ASX      Routing-Instance: MP-ADMIN-CXA02
+  Forwarding routing-instance: MP-ADMIN-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Cease
+  Export: [ MP-ADMIN-out ] Import: [ MP-ADMIN-in ]
+  Options: <LocalAddress AddressFamily PeerAS Refresh As Override>
+  Options: <GracefulShutdownRcv>
+  Address families configured: inet-unicast
+  Local Address: 10.210.4.205 Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 3
+  Last flap event: InterfaceAddrDeleted
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.52     Local ID: 10.210.4.205      Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 1    Peer index: 0    SNMP index: 2     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.3927                    
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table MP-ADMIN-CXA02.inet.0 Bit: 50001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            76
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+    Advertised prefixes:          47
+  Last traffic (seconds): Received 6    Sent 1    Checked 12291950
+  Input messages:  Total 409835	Updates 115	Refreshes 0	Octets 7791163
+  Output messages: Total 462841	Updates 16610	Refreshes 0	Octets 9354239
+  Output Queue[4]: 0            (MP-ADMIN-CXA02.inet.0, inet-unicast)
+Peer: 10.210.4.214+48436 AS 58535 Local: 10.210.4.213+179 AS 8220 
+  Description: MP IDRAC perfixes from CXA-ASX
+  Group: MP-IDRAC-CXA-ASX      Routing-Instance: MP-IDRAC-CXA02
+  Forwarding routing-instance: MP-IDRAC-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Cease
+  Export: [ MP-IDRAC-out ] Import: [ MP-IDRAC-in ]
+  Options: <LocalAddress AddressFamily PeerAS Refresh As Override>
+  Options: <GracefulShutdownRcv>
+  Address families configured: inet-unicast
+  Local Address: 10.210.4.213 Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 3
+  Last flap event: InterfaceAddrDeleted
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.52     Local ID: 10.210.4.213      Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 2    Peer index: 0    SNMP index: 3     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.3928                    
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table MP-IDRAC-CXA02.inet.0 Bit: 60001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            76
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+    Advertised prefixes:          28
+  Last traffic (seconds): Received 6    Sent 3    Checked 12291951
+  Input messages:  Total 409837	Updates 118	Refreshes 0	Octets 7791301
+  Output messages: Total 462728	Updates 16497	Refreshes 0	Octets 9346112
+  Output Queue[5]: 0            (MP-IDRAC-CXA02.inet.0, inet-unicast)
+Peer: 10.210.6.237+179 AS 58535 Local: 10.210.6.236+54424 AS 8220 
+  Group: PROV-CHI_X            Routing-Instance: PROV-CHI_X-CXA02
+  Forwarding routing-instance: PROV-CHI_X-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Hold Timer Expired Error
+  Export: [ PROV-CHI_X-nat-range-out ] Import: [ PROV-CHI_X-prefixes-in ]
+  Options: <RemovePrivateAS LogUpDown PeerAS Refresh>
+  Options: <GracefulShutdownRcv>
+  Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 6
+  Last flap event: HoldTime
+  Error: 'Hold Timer Expired Error' Sent: 3 Recv: 0
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.50     Local ID: 202.94.78.15      Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 8    Peer index: 0    SNMP index: 9     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.281                     
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table PROV-CHI_X-CXA02.inet.0 Bit: c0001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            0
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+    Advertised prefixes:          0
+  Last traffic (seconds): Received 21   Sent 8    Checked 2616451
+  Input messages:  Total 87218	Updates 2	Refreshes 0	Octets 1657150
+  Output messages: Total 94977	Updates 0	Refreshes 0	Octets 1804567
+  Output Queue[11]: 0           (PROV-CHI_X-CXA02.inet.0, inet-unicast)
+Peer: 10.210.6.249+179 AS 58535 Local: 10.210.6.248+62217 AS 8220 
+  Group: PROV-ASX              Routing-Instance: PROV-ASX-CXA02
+  Forwarding routing-instance: PROV-ASX-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Hold Timer Expired Error
+  Export: [ PROV-ASX-nat-range-out ] Import: [ PROV-ASX-prefixes-in ]
+  Options: <RemovePrivateAS LogUpDown PeerAS Refresh>
+  Options: <GracefulShutdownRcv>
+  Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 5
+  Last flap event: HoldTime
+  Error: 'Hold Timer Expired Error' Sent: 2 Recv: 0
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.42     Local ID: 203.0.119.247     Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 5    Peer index: 0    SNMP index: 6     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.279                     
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table PROV-ASX-CXA02.inet.0 Bit: 90001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              7
+    Received prefixes:            11
+    Accepted prefixes:            10
+    Suppressed due to damping:    0
+    Advertised prefixes:          4
+  Last traffic (seconds): Received 8    Sent 22   Checked 1404951
+  Input messages:  Total 46842	Updates 11	Refreshes 0	Octets 890369
+  Output messages: Total 50997	Updates 1	Refreshes 0	Octets 968995
+  Output Queue[8]: 0            (PROV-ASX-CXA02.inet.0, inet-unicast)
+Peer: 10.210.7.84+179 AS 58535 Local: 10.210.7.85+49877 AS 8220 
+  Group: PROV-ASXCOMNEWS_MRSTAR Routing-Instance: PROV-ASXCOMNEWS_MRSTAR-CXA02
+  Forwarding routing-instance: PROV-ASXCOMNEWS_MRSTAR-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Hold Timer Expired Error
+  Export: [ PROV-ASXCOMNEWS_MRSTAR-nat-range-out ] Import: [ PROV-ASXCOMNEWS_MRSTAR-prefixes-in ]
+  Options: <RemovePrivateAS LogUpDown PeerAS Refresh>
+  Options: <GracefulShutdownRcv>
+  Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 5
+  Last flap event: HoldTime
+  Error: 'Hold Timer Expired Error' Sent: 2 Recv: 0
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.42     Local ID: 10.210.7.85       Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 6    Peer index: 0    SNMP index: 7     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.283                     
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table PROV-ASXCOMNEWS_MRSTAR-CXA02.inet.0 Bit: a0001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              1
+    Received prefixes:            1
+    Accepted prefixes:            1
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Last traffic (seconds): Received 28   Sent 22   Checked 1404950
+  Input messages:  Total 46834	Updates 2	Refreshes 0	Octets 889886
+  Output messages: Total 50996	Updates 1	Refreshes 0	Octets 968957
+  Output Queue[9]: 0            (PROV-ASXCOMNEWS_MRSTAR-CXA02.inet.0, inet-unicast)
+Peer: 10.210.7.189+48072 AS 58535 Local: 10.210.7.188+179 AS 8220 
+  Group: PROV-CBOE             Routing-Instance: PROV-CBOE-CXA02
+  Forwarding routing-instance: PROV-CBOE-CXA02  
+  Type: External    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: Hold Timer Expired Error
+  Export: [ AS58535-PROV-CBOE-out ] Import: [ AS58535-PROV-CBOE-in ]
+  Options: <RemovePrivateAS LogUpDown PeerAS Refresh>
+  Options: <GracefulShutdownRcv>
+  Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 6
+  Last flap event: HoldTime
+  Error: 'Hold Timer Expired Error' Sent: 3 Recv: 0
+  Error: 'Cease' Sent: 3 Recv: 0
+  Peer ID: 10.210.0.50     Local ID: 74.115.128.11     Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 7    Peer index: 0    SNMP index: 8     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  Local Interface: xe-0/0/1.12                      
+  NLRI for restart configured on peer: inet-unicast
+  NLRI advertised by peer: inet-unicast
+  NLRI for this session: inet-unicast
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-unicast
+  NLRI of all end-of-rib markers sent: inet-unicast
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 58535)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-unicast inet-vpn-unicast
+  Table PROV-CBOE-CXA02.inet.0 Bit: b0001
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              8
+    Received prefixes:            8
+    Accepted prefixes:            8
+    Suppressed due to damping:    0
+    Advertised prefixes:          0
+  Last traffic (seconds): Received 21   Sent 17   Checked 2616451
+  Input messages:  Total 87222	Updates 5	Refreshes 0	Octets 1657399
+  Output messages: Total 94977	Updates 0	Refreshes 0	Octets 1804567
+  Output Queue[10]: 0           (PROV-CBOE-CXA02.inet.0, inet-unicast)
+Peer: 194.180.107.100+179 AS 8220 Local: 194.180.107.45+60471 AS 8220 
+  Description: IBGP-WITH-RR-ESGPRR01
+  Group: INTERNAL-CORE-RR      Routing-Instance: master
+  Forwarding routing-instance: master  
+  Type: Internal    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: None
+  Options: <LocalAddress MPNexthop AuthKey LogUpDown AddressFamily Rib-group Refresh>
+  Options: <GracefulShutdownRcv>
+  Authentication key is configured
+  Address families configured: inet-unicast inet-vpn-unicast inet-mvpn
+  Local Address: 194.180.107.45 Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 1
+  Last flap event: TransportError
+  Peer ID: 194.180.107.100 Local ID: 194.180.107.45    Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 0    Peer index: 0    SNMP index: 0     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  NLRI for restart configured on peer: inet-unicast inet-vpn-unicast inet-mvpn
+  NLRI advertised by peer: inet-vpn-unicast inet-mvpn
+  NLRI for this session: inet-vpn-unicast inet-mvpn
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-vpn-unicast inet-mvpn
+  NLRI of all end-of-rib markers sent: inet-vpn-unicast inet-mvpn
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 8220)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-vpn-unicast
+  NLRI(s) enabled for color nexthop resolution: inet-vpn-unicast
+  Table bgp.l3vpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              1083
+    Received prefixes:            1087
+    Accepted prefixes:            1087
+    Suppressed due to damping:    0
+  Table bgp.mvpn.0 Bit: 40000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              61
+    Received prefixes:            61
+    Accepted prefixes:            61
+    Suppressed due to damping:    0
+    Advertised prefixes:          13
+  Table MP-ADMIN-CXA02.inet.0 Bit: 50000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              44
+    Received prefixes:            61
+    Accepted prefixes:            61
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table MP-IDRAC-CXA02.inet.0 Bit: 60000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              25
+    Received prefixes:            39
+    Accepted prefixes:            39
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table MP-PROD-BACKBONE-CXA02.inet.0 Bit: 70000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              28
+    Received prefixes:            36
+    Accepted prefixes:            36
+    Suppressed due to damping:    0
+    Advertised prefixes:          74
+  Table MP-UAT-BACKBONE-CXA02.inet.0 Bit: 80000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              30
+    Received prefixes:            35
+    Accepted prefixes:            35
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table PROV-ASX-CXA02.inet.0 Bit: 90000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            0
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+    Advertised prefixes:          11
+  Table PROV-ASXCOMNEWS_MRSTAR-CXA02.inet.0 Bit: a0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              285
+    Received prefixes:            291
+    Accepted prefixes:            291
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table PROV-CBOE-CXA02.inet.0 Bit: b0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              285
+    Received prefixes:            291
+    Accepted prefixes:            291
+    Suppressed due to damping:    0
+    Advertised prefixes:          10
+  Table PROV-CHI_X-CXA02.inet.0 Bit: c0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              285
+    Received prefixes:            291
+    Accepted prefixes:            291
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table PROV-IFS-CXA02.inet.0 Bit: d0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              286
+    Received prefixes:            293
+    Accepted prefixes:            293
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table CUST-AUTUMN_COMPASS-ADMIN-CXA02.inet.0 Bit: e0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              3
+    Received prefixes:            4
+    Accepted prefixes:            4
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table CUST-QUADEYE-ADMIN-CXA02.inet.0 Bit: f0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              2
+    Received prefixes:            2
+    Accepted prefixes:            2
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table CUST-SCHONFELD-ADMIN-CXA02.inet.0 Bit: 100000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              6
+    Received prefixes:            10
+    Accepted prefixes:            10
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table MP-ACCEDIAN-CXA02.inet.0 Bit: 110000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              366
+    Received prefixes:            369
+    Accepted prefixes:            369
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table MP-DCN-CXA02.inet.0 Bit: 120000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              72
+    Received prefixes:            76
+    Accepted prefixes:            76
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table MP-INFRA-DC.inet.0 Bit: 130000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              56
+    Received prefixes:            79
+    Accepted prefixes:            79
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table MP-OSS-CXA02.inet.0 Bit: 140000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              366
+    Received prefixes:            382
+    Accepted prefixes:            382
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table PROV-ASXCOMNEWS_MRSTAR-outside-CXA02.inet.0 Bit: 150000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              1
+    Received prefixes:            2
+    Accepted prefixes:            2
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table PROV-FEX-CXA02.inet.0 Bit: 160000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              286
+    Received prefixes:            293
+    Accepted prefixes:            293
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table MP-PROD-BACKBONE-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              49
+    Received prefixes:            49
+    Accepted prefixes:            49
+    Suppressed due to damping:    0
+  Table MP-UAT-BACKBONE-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              11
+    Received prefixes:            11
+    Accepted prefixes:            11
+    Suppressed due to damping:    0
+  Table PROV-ASX-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              0
+    Received prefixes:            0
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+  Table PROV-CBOE-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              1
+    Received prefixes:            1
+    Accepted prefixes:            1
+    Suppressed due to damping:    0
+  Table PROV-CHI_X-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              0
+    Received prefixes:            0
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+  Last traffic (seconds): Received 6    Sent 26   Checked 38897624
+  Input messages:  Total 11608767	Updates 10690632	Refreshes 0	Octets 1609011391
+  Output messages: Total 1414674	Updates 2587	Refreshes 0	Octets 27062811
+  Output Queue[3]: 0            (bgp.mvpn.0, inet-mvpn)
+  Output Queue[4]: 0            (MP-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[5]: 0            (MP-IDRAC-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[6]: 0            (MP-PROD-BACKBONE-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[7]: 0            (MP-UAT-BACKBONE-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[8]: 0            (PROV-ASX-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[9]: 0            (PROV-ASXCOMNEWS_MRSTAR-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[10]: 0           (PROV-CBOE-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[11]: 0           (PROV-CHI_X-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[12]: 0           (PROV-IFS-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[13]: 0           (CUST-AUTUMN_COMPASS-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[14]: 0           (CUST-QUADEYE-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[15]: 0           (CUST-SCHONFELD-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[16]: 0           (MP-ACCEDIAN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[17]: 0           (MP-DCN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[18]: 0           (MP-INFRA-DC.inet.0, inet-vpn-unicast)
+  Output Queue[19]: 0           (MP-OSS-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[20]: 0           (PROV-ASXCOMNEWS_MRSTAR-outside-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[21]: 0           (PROV-FEX-CXA02.inet.0, inet-vpn-unicast)
+Peer: 194.180.107.101+14099 AS 8220 Local: 194.180.107.45+179 AS 8220 
+  Description: IBGP-WITH-RR-EHKPRR01
+  Group: INTERNAL-CORE-RR      Routing-Instance: master
+  Forwarding routing-instance: master  
+  Type: Internal    State: Established    Flags: <Sync>
+  Last State: OpenConfirm   Last Event: RecvKeepAlive
+  Last Error: None
+  Options: <LocalAddress MPNexthop AuthKey LogUpDown AddressFamily Rib-group Refresh>
+  Options: <GracefulShutdownRcv>
+  Authentication key is configured
+  Address families configured: inet-unicast inet-vpn-unicast inet-mvpn
+  Local Address: 194.180.107.45 Holdtime: 90 Preference: 170
+  Graceful Shutdown Receiver local-preference: 0
+  Number of flaps: 1
+  Last flap event: TransportError
+  Peer ID: 194.180.107.101 Local ID: 194.180.107.45    Active Holdtime: 90
+  Keepalive Interval: 30         Group index: 0    Peer index: 1    SNMP index: 1     
+  I/O Session Thread: bgpio-0 State: Enabled
+  BFD: disabled, down
+  NLRI for restart configured on peer: inet-unicast inet-vpn-unicast inet-mvpn
+  NLRI advertised by peer: inet-vpn-unicast inet-mvpn
+  NLRI for this session: inet-vpn-unicast inet-mvpn
+  Peer supports Refresh capability (2)
+  Stale routes from peer are kept for: 300
+  Peer does not support Restarter functionality
+  NLRI of received end-of-rib markers: inet-vpn-unicast inet-mvpn
+  NLRI of all end-of-rib markers sent: inet-vpn-unicast inet-mvpn
+  Peer does not support Receiver functionality
+  Peer does not support LLGR Restarter or Receiver functionality
+  Peer supports 4 byte AS extension (peer-as 8220)
+  Peer does not support Addpath
+  NLRI that peer supports extended nexthop encoding for: inet-vpn-unicast
+  NLRI(s) enabled for color nexthop resolution: inet-vpn-unicast
+  Table bgp.l3vpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              4
+    Received prefixes:            1087
+    Accepted prefixes:            1087
+    Suppressed due to damping:    0
+  Table bgp.mvpn.0 Bit: 40000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            61
+    Accepted prefixes:            61
+    Suppressed due to damping:    0
+    Advertised prefixes:          13
+  Table MP-ADMIN-CXA02.inet.0 Bit: 50000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            61
+    Accepted prefixes:            61
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table MP-IDRAC-CXA02.inet.0 Bit: 60000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            39
+    Accepted prefixes:            39
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table MP-PROD-BACKBONE-CXA02.inet.0 Bit: 70000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            36
+    Accepted prefixes:            36
+    Suppressed due to damping:    0
+    Advertised prefixes:          74
+  Table MP-UAT-BACKBONE-CXA02.inet.0 Bit: 80000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            35
+    Accepted prefixes:            35
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table PROV-ASX-CXA02.inet.0 Bit: 90000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            0
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+    Advertised prefixes:          11
+  Table PROV-ASXCOMNEWS_MRSTAR-CXA02.inet.0 Bit: a0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            291
+    Accepted prefixes:            291
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table PROV-CBOE-CXA02.inet.0 Bit: b0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            291
+    Accepted prefixes:            291
+    Suppressed due to damping:    0
+    Advertised prefixes:          10
+  Table PROV-CHI_X-CXA02.inet.0 Bit: c0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            291
+    Accepted prefixes:            291
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table PROV-IFS-CXA02.inet.0 Bit: d0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            293
+    Accepted prefixes:            293
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table CUST-AUTUMN_COMPASS-ADMIN-CXA02.inet.0 Bit: e0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            4
+    Accepted prefixes:            4
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table CUST-QUADEYE-ADMIN-CXA02.inet.0 Bit: f0000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            2
+    Accepted prefixes:            2
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table CUST-SCHONFELD-ADMIN-CXA02.inet.0 Bit: 100000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            10
+    Accepted prefixes:            10
+    Suppressed due to damping:    0
+    Advertised prefixes:          3
+  Table MP-ACCEDIAN-CXA02.inet.0 Bit: 110000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            369
+    Accepted prefixes:            369
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table MP-DCN-CXA02.inet.0 Bit: 120000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              4
+    Received prefixes:            76
+    Accepted prefixes:            76
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table MP-INFRA-DC.inet.0 Bit: 130000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            79
+    Accepted prefixes:            79
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table MP-OSS-CXA02.inet.0 Bit: 140000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            382
+    Accepted prefixes:            382
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table PROV-ASXCOMNEWS_MRSTAR-outside-CXA02.inet.0 Bit: 150000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            2
+    Accepted prefixes:            2
+    Suppressed due to damping:    0
+    Advertised prefixes:          1
+  Table PROV-FEX-CXA02.inet.0 Bit: 160000
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: in sync
+    Active prefixes:              0
+    Received prefixes:            293
+    Accepted prefixes:            293
+    Suppressed due to damping:    0
+    Advertised prefixes:          2
+  Table MP-PROD-BACKBONE-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              0
+    Received prefixes:            49
+    Accepted prefixes:            49
+    Suppressed due to damping:    0
+  Table MP-UAT-BACKBONE-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              0
+    Received prefixes:            11
+    Accepted prefixes:            11
+    Suppressed due to damping:    0
+  Table PROV-ASX-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              0
+    Received prefixes:            0
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+  Table PROV-CBOE-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              0
+    Received prefixes:            1
+    Accepted prefixes:            1
+    Suppressed due to damping:    0
+  Table PROV-CHI_X-CXA02.mvpn.0
+    RIB State: BGP restart is complete
+    RIB State: VPN restart is complete
+    Send state: not advertising
+    Active prefixes:              0
+    Received prefixes:            0
+    Accepted prefixes:            0
+    Suppressed due to damping:    0
+  Last traffic (seconds): Received 1    Sent 1    Checked 37694988
+  Input messages:  Total 11182205	Updates 10288261	Refreshes 0	Octets 1554570234
+  Output messages: Total 1370945	Updates 2516	Refreshes 0	Octets 26227136
+  Output Queue[3]: 0            (bgp.mvpn.0, inet-mvpn)
+  Output Queue[4]: 0            (MP-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[5]: 0            (MP-IDRAC-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[6]: 0            (MP-PROD-BACKBONE-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[7]: 0            (MP-UAT-BACKBONE-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[8]: 0            (PROV-ASX-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[9]: 0            (PROV-ASXCOMNEWS_MRSTAR-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[10]: 0           (PROV-CBOE-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[11]: 0           (PROV-CHI_X-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[12]: 0           (PROV-IFS-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[13]: 0           (CUST-AUTUMN_COMPASS-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[14]: 0           (CUST-QUADEYE-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[15]: 0           (CUST-SCHONFELD-ADMIN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[16]: 0           (MP-ACCEDIAN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[17]: 0           (MP-DCN-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[18]: 0           (MP-INFRA-DC.inet.0, inet-vpn-unicast)
+  Output Queue[19]: 0           (MP-OSS-CXA02.inet.0, inet-vpn-unicast)
+  Output Queue[20]: 0           (PROV-ASXCOMNEWS_MRSTAR-outside-CXA02.inet.0, inet-vpn-unicast)

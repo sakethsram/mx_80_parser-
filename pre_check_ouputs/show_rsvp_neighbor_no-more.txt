@@ -1,0 +1,5 @@
+RSVP neighbor: 4 learned
+Address            Idle Up/Dn LastChange HelloInt HelloTx/Rx MsgRcvd
+194.180.107.35        0  1/0  69w1d 21:24:27        9 4654964/4654963 3869
+194.180.107.44        0  1/0  44w3d 19:17:45        9 4654741/4654694 178
+194.180.106.156       0  2/1  31w6d 5:12:45        9 4654759/4654737 789463

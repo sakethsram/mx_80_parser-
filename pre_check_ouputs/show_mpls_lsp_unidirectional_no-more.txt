@@ -1,0 +1,15 @@
+Ingress LSP: 19 sessions
+Total 0 displayed, Up 0, Down 0
+
+Egress LSP: 16 sessions
+To              From            State   Rt Style Labelin Labelout LSPname 
+194.180.107.45  194.180.107.35  Up       0  1 SE       3        - Bypass->194.180.106.155
+194.180.107.45  194.180.107.44  Up       0  1 SE       3        - Bypass->194.180.106.157
+Total 2 displayed, Up 2, Down 0
+
+Transit LSP: 10 sessions
+To              From            State   Rt Style Labelin Labelout LSPname 
+10.210.0.5      194.180.107.44  Up       0  1 SE    5820   432652 Bypass->194.180.106.152
+194.180.107.34  194.180.107.35  Up       0  1 SE    5858     8230 Bypass->10.210.1.205
+194.180.107.35  194.180.107.34  Up       0  1 SE    5859        3 Bypass->10.210.1.206
+194.180.107.44  10.210.0.5      Up       0  1 SE    5821        3 Bypass->194.180.106.153

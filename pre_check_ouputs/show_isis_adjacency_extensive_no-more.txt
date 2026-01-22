@@ -1,0 +1,41 @@
+ASXPER01
+  Interface: xe-0/0/2.0, Level: 2, State: Up, Expires in 21 secs
+  Priority: 0, Up/Down transitions: 3, Last transition: 31w6d 05:13:22 ago
+  Circuit type: 2, Speaks: IP, IPv6
+  Topologies: Unicast
+  Restart capable: Yes, Adjacency advertisement: Advertise
+  IP addresses: 194.180.106.156
+  Level 2 IPv4   protected Adj-SID:    2001, Flags: -BVL--
+  Level 2 IPv4 unprotected Adj-SID:    2002, Flags: --VL--
+  Transition log:
+  When                  State        Event           Down reason
+  Thu Feb  6 12:35:10   Up           Seenself        
+  Tue May  6 02:40:15   Down         Interface Down  Interface Down
+  Tue May  6 02:40:28   Up           Seenself        
+
+SGXPER02
+  Interface: xe-0/0/3.0, Level: 2, State: Up, Expires in 26 secs
+  Priority: 0, Up/Down transitions: 47, Last transition: 1w3d 23:36:42 ago
+  Circuit type: 2, Speaks: IP, IPv6
+  Topologies: Unicast
+  Restart capable: Yes, Adjacency advertisement: Advertise
+  IP addresses: 194.180.106.154
+  Level 2 IPv4   protected Adj-SID:    2084, Flags: -BVL--
+  Level 2 IPv4 unprotected Adj-SID:    2085, Flags: --VL--
+  Transition log:
+  When                  State        Event           Down reason
+  Fri Aug 15 08:31:31   Down         Aged Out        BFD Session Down
+  Fri Aug 15 08:31:32   Up           Seenself        
+  Fri Aug 15 08:32:02   Down         Interface Down  3-Way Handshake Failed
+  Fri Aug 15 08:32:42   Up           Seenself        
+  Sat Oct 25 08:00:09   Down         Interface Down  3-Way Handshake Failed
+  Sat Oct 25 08:00:10   Up           Seenself        
+  Sat Nov  1 04:19:20   Down         Aged Out        BFD Session Down
+  Sat Nov  1 04:19:27   Up           Seenself        
+  Mon Nov 24 04:34:18   Down         Aged Out        BFD Session Down
+  Mon Nov 24 04:34:19   Up           Seenself        
+  Mon Nov 24 04:34:52   Down         Aged Out        BFD Session Down
+  Mon Nov 24 04:34:52   Up           Seenself        
+  Wed Dec  3 08:30:27   Down         Interface Down  3-Way Handshake Failed
+  Wed Dec  3 08:30:34   Up           Seenself        
+  Thu Dec  4 08:17:00   Down         Aged Out        BFD Session Down

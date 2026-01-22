@@ -1,0 +1,2 @@
+Interface        State       Administrative groups (x: extended)
+xe-0/0/2.0       Up          SHUNT

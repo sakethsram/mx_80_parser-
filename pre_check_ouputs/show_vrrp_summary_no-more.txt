@@ -1,0 +1,18 @@
+Interface     State       Group   VR state       VR Mode    Type   Address 
+ge-1/1/5.605  up              1   master          Active    lcl    100.70.16.19       
+                                                            vip    100.70.16.17       
+ge-1/1/5.605  up              2   backup          Active    lcl    100.70.16.3        
+                                                            vip    100.70.16.1        
+ge-1/1/6.3900 up              1   backup          Active    lcl    10.210.129.83      
+                                                            vip    10.210.129.81      
+ge-1/1/6.3900 up              2   master          Active    lcl    10.210.129.99      
+                                                            vip    10.210.129.97      
+ge-1/1/6.3901 up              1   backup          Active    lcl    10.210.130.83      
+                                                            vip    10.210.130.81      
+ge-1/1/6.3901 up              2   master          Active    lcl    10.210.130.99      
+                                                            vip    10.210.130.97      
+ge-1/1/6.3955 up              1   backup          Active    lcl    10.210.5.163       
+                                                            vip    10.210.5.161       
+ge-1/1/6.3994 up              1   backup          Active    lcl    10.210.5.92        
+                                                            vip    10.210.5.89        
+ge-1/1/6.3995 up              1   backup          Active    lcl    10.210.5.149
